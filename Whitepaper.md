@@ -5,7 +5,7 @@
     + [Order Scheme](#Order-Scheme)
     + [Translated Orders](#Translated-Orders)
   * [Smart Contract](#Smart-Contract)
-    + [Check Of Subscript](#Check-Of-Subscript)
+    + [Check Of Signature](#Check-Of-Signature)
     + [Full And Partial Execution Of Orders](#Full-And-Partial-Execution-Of-Orders)
     + [Validity](#Validity)
     + [Cancel Orders](#Cancel-Orders)
@@ -37,10 +37,10 @@ At this stage, we give a review on the sequence of steps that are basic for the 
 4. **Taker** intercepts the order and decides whether to execute this order or not.
 5. **Taker** makes a deposit on the contract **DEX** for information on the balance of token **B** and operations with it.
 6. **Taker** submits a signed **Maker** order to the contract **DEX**.
-7. Contract **DEX** verifies **Maker`s** subscript, checks data whether the execution of the order has not expired, and the order has not being executed by someone else. In case all necessary conditions are followed, the contract exchanges tokens between the two parties according to specified rate.
+7. Contract **DEX** verifies **Maker`s** signature, checks data whether the execution of the order has not expired, and the order has not being executed by someone else. In case all necessary conditions are followed, the contract exchanges tokens between the two parties according to specified rate.
 
 ### Order Organization
-Each order is a data array, which consists of order parameters, hash and **Maker’s** subscript. All the parameters are combined and hashed by using the **sha3 ()** function, then **Maker** signs the created hash order by using its private key. 
+Each order is a data array, which consists of order parameters, hash and **Maker’s** signature. All the parameters are combined and hashed by using the **sha3 ()** function, then **Maker** signs the created hash order by using its private key. 
 
 #### Order Scheme
 This data scheme allows both parties of the transaction to exchange orders with each other directly by using any convenient means of communication.
@@ -72,10 +72,10 @@ For creating liquidity, there must be public platforms where both buyers and sel
 ### Smart Contract
 The protocol of exchange is implemented as part of a smart contract on Ethereum blockchain - an **open source**, which does not charge any additional fees, except the gas cost on Ethereum network. Smart contract is written on **Solidity** language.
 
-#### Check Of Subscript
-Smart-contract of the exchange checks subscript of **Maker** with **ecRecover()** function, which takes hash and subscript as arguments and gives back a public key, which creates a subscript.
+#### Check Of Signature
+Smart-contract of the exchange checks signature of **Maker** with **ecRecover()** function, which takes hash and signature as arguments and gives back a public key, which creates a signature.
 
-If the open key which turns back to **ecRecover** coincide with **Maker’s** subscript, the subscript is veritable. 
+If the open key which turns back to **ecRecover** coincide with **Maker’s** signature, the signature is veritable. 
 ```
 address publicKey = ecrecover(hash, signature(hash_));
 
@@ -93,7 +93,7 @@ Total units of tokenA to be filled (valueFill ≤ valueA)
 
 
 #### Validity
-Validity of order is defined by **Maker** at the moment of subscripting the order. Time within the limits of **EVM** is set by the timestamps of the blocks, which are changed each time a new block is extracted.
+Validity of order is defined by **Maker** at the moment of signaturing the order. Time within the limits of **EVM** is set by the timestamps of the blocks, which are changed each time a new block is extracted.
 
 ```
 web3.eth.getBlockNumber()
