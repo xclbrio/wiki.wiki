@@ -11,6 +11,10 @@ At present, decentralized exchange offers full transparency of the process and p
 ## Exchange algorithm  
 At this stage, we give a review on the sequence of steps that are basic for the exchange of tokens of **ERC20** standard using the **Excalibur _** protocol:
 
+<p align="center">
+  <img src="https://github.com/xclbrio/styleGuide/blob/master/exchangeAlgorithm.svg">
+</p>
+
 1. **Maker** makes a deposit on a decentralized exchange contract (**DEX**) for getting an opportunity of making transactions and obtaining information about the current balance of the token **A**.
 2. **Maker** creates an order for exchanging a token **A** on a token **B**, indicating preferred exchange rate, period of execution, and also signs the order with the private key.
 3. **Maker** can share the created order by any arbitrary communication (messengers, e-mail, etc.).
@@ -44,6 +48,10 @@ Below is the order data scheme:
 
 ### 2.1.2 Translated orders
 For creating liquidity, there must be public platforms where both buyers and sellers can base orders and execute them. Those places are decentralized exchanges (**DEX**), which unite all orders of its pool and transmit them to **Taker’s**. Apart from creating order books and visualization of the trades’ statistics, creators of **DEX** has an opportunity to imply their own operational fees. **DEX** is not finishing transactions on behalf of the market’s participants – it is done by participants themselves. 
+
+<p align="center">
+  <img src="https://github.com/xclbrio/styleGuide/blob/master/translatedOrders.svg">
+</p>
 
 ### 2.2 Smart contract
 The protocol of exchange is implemented as part of a smart contract on Ethereum blockchain - an **open source**, which does not charge any additional fees, except the gas cost on Ethereum network. Smart contract is written on **Solidity** language.
@@ -82,10 +90,14 @@ The **Cancel ()** function collates the hash order with the maximum order value 
 
 As a rule, **Makers** should avoid transactions in the blockchain, setting the expiration time of the order in accordance with the frequency, that they intend to update their orders. One of the problems with this approach is that it can create situations where the manufacturer is trying to cancel its order at the same time which **Taker** is trying to execute the same warrant. One of the two sides of the deal will fail by wasting gas, depending on the sequence in which the two transactions are processed by the miner. Uncertainty regarding the sequence in which transactions are extracted can sometimes lead to undesirable results. This uncertainty may increase if the blockchain **Ethereum** experiences a significant lag in the processing of pending transactions.
 
-## 3 Decentralized lay of liquidity (DLL)
+## 3 Decentralized liquidity Layer(DLL)
 As the protocol **Excalibur _** contains a single standard of the order’s object, all products launched on the protocol will generate a large number of orders of one standard, which allows one **DEX** to provide users with orders created on others **DEX**. Thus, it is possible to implement a single global liquidity pool (**Decentralized Liquidity Layer**, **DLL**), which can be connected by any product using the **Excalibur _** protocol.
 
 **DLL** is a decentralized (**P2P**) peer-to-peer network that runs above the main network **Ethereum**, and instantly allows to receive data on new generated orders from each network node. **DEX** can independently filter orders and decide which ones to show on its site. This solution allows to increase the level of liquidity at any, even just launched **DEX**, which has a small audience.
+
+<p align="center">
+  <img src="https://github.com/xclbrio/styleGuide/blob/master/decentralizedLiquidityLayer.svg">
+</p>
 
 Proceeding from the mentioned above liquidity problem, usage of **DLL** implies charges as a percentage of the commission for each **DEX** in the pool. This measure is necessary to motivate the creation of total liquidity, which will be described in the following sections.
 
