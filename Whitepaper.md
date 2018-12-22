@@ -148,7 +148,7 @@ The commission that the global pool charges with **DEX** is calculated by using 
 ```
 
 From the formula it can be seen that the more liquidity that **DEX** provides, the less commission the global pool charges on this **DEX**.
-**EXL** token holders can set the price of connection to the global pool, which is calculated and paid in **EXL** equivalent. In order to pay for connection to the global pool, you need to send tokens to the protocol contract when registering the product address (for more information about the address, see **[DLL Algoritm](https://github.com/xclbrio/wiki/wiki/Whitepaper#dll-algorithm)**). **These tokens are burned and therefore stop turning over the network.**
+**EXL** token holders can set the price of connection to the global pool, which is calculated and paid in **EXL** equivalent. In order to pay for connection to the global pool, you need to send tokens to the protocol contract when registering the product address (for more information about the address, see [`DLL Algoritm`](https://github.com/xclbrio/wiki/wiki/Whitepaper#dll-algorithm)). **These tokens are burned and therefore stop turning over the network.**
 
 With the help of the **EXL** token, holders can vote for:
 * The duration of the liquidity calculation period, i.e., determine when the next token emission will occur.
