@@ -1,6 +1,4 @@
-# Excalibur_ JavaScript Library
-
-NOTE: Documentation will receive updates along with library updates.
+> NOTE: Documentation will receive updates along with library updates.
 
 ## Table of contents
 
