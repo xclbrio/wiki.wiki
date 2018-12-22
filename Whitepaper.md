@@ -1,14 +1,14 @@
 ## Abstract
 The document gives description for **Excalibur_** protocol, intended for exchange security/utility tokens of **ERC20** standard, which fulfills the **KYC** requirements and creates unified decentralized liquidity pool. The protocol is an open source, which is spread under the **Apache-2.0** license and contains the basic functional for decentralized trading. This release of the protocol gives an opportunity of using it for developing any decentralized application in networks which supports smart contracts **Solidity**. The major goal of developing this protocol is to provide legal and convenient exchange of **utility** and **security** assets
 
-## 1 Introduction
+## Introduction
 At present, decentralized exchange offers full transparency of the process and possibility of exchanging assets without third parties. Thus, decentralized exchange strongly transforms the existing exchange market. Each user of cryptocurrency wallet can start using the exchange without registration, without going through the procedure **KYC** and without paying any state tax charges. Also, this model is user friendly, although despite all the advantages, decentralized exchanges today constitute a small percentage of the total exchange of cryptocurrency assets. In our opinion, there are several basic problems that need to be solved before decentralized exchanges are accepted in most of geographic locations and replace centralized exchanges:
 
 1. **Stimulation of market making** - Absence of the system that can stimulate decentralized trades leads to significant decrease of the traders’ interest in decentralized platforms. Therefore, it is necessary to release an algorithm of incentives for creation of liquidity, which is fair for both exchanges and users who create liquidity.
 1. **Regulation** - We believe that governments will increase surveillance under the exchange of cryptocurrencies and tokens. For that reason, the decentralized exchange protocol should be able to provide **Anti Money Laundering** and **Know Your Customer** procedures.
 1. **Portfolio** - Most of the decentralized platforms do not provide an option for getting the detailed analysis of trades and making extracts to confirm the income. The **Excalibur _** protocol supports this opportunity – it would help users to interact with government agencies and declare their income.
 
-## 2 Description of exchange algorithm 
+## Exchange algorithm  
 At this stage, we give a review on the sequence of steps that are basic for the exchange of tokens of **ERC20** standard using the **Excalibur _** protocol:
 
 1. **Maker** makes a deposit on a decentralized exchange contract (**DEX**) for getting an opportunity of making transactions and obtaining information about the current balance of the token **A**.
