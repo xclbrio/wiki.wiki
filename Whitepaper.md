@@ -104,7 +104,7 @@ if (dexMakerAddress_ != dexTakerAddress_ && confirmedDllDex[dexMakerAddress_]) t
 
 Thus, those **DEX** that are not registered in **DLL** can only execute your orders, i.e., those created by their local users.
 
-### 3.2 Maker Promotion System (EXL)
+### 3.2 Maker Motivation System (EXL)
 Each **DEX** pays a certain percentage of commissions while using **DLL**. This fee is sent to a special contract **Storage** which provides a protocol token **EXL**.
 
 Each token holder has a part of **Storage** assets proportional to the number of holder tokens. The holder can exchange their tokens at any time for a part of the assets that are in **Storage**.
