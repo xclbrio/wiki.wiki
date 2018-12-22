@@ -131,7 +131,7 @@ If the product is not registered in the global pool, it is still able to connect
 if (dexMakerAddress_ != dexTakerAddress_ && confirmedDllDex[dexMakerAddress_]) throw;
 ```
 
-Thus, those **DEX** that are not registered in **DLL** can only execute your orders, i.e., those created by their local users.
+Thus, those **DEX** that are not registered in **DLL** can only execute own orders, i.e., those created by their local users.
 
 ### Maker Motivation System
 Each **DEX** pays a certain percentage of commissions while using **DLL**. This fee is sent to a special contract **Storage** which provides a protocol token **EXL**.
