@@ -29,7 +29,7 @@ NOTE: Documentation will receive updates along with library updates.
     * [Tokens withdraw without MetaMask](#tokens-withdraw-without-metamask)
     * [Tokens exchange without MetaMask](#tokens-exchange-without-metamask)
     * [Cancel cryptocurrency buy or sell order without MetaMask](#cancel-cryptocurrency-buy-or-sell-order-without-MetaMask)
-    * [Transform from or to wei](#transfrom-from-or-to-wei)
+    * [Transform from or to wei](#transform-from-or-to-wei)
     * [Information about version](#information-about-version)
     
 ## Getting started
