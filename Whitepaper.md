@@ -119,7 +119,7 @@ As the protocol **Excalibur _** contains a single standard of the order’s obje
 Proceeding from the mentioned above liquidity problem, usage of **DLL** implies charges as a percentage of the commission for each **DEX** in the pool. This measure is necessary to motivate the creation of total liquidity, which will be described in the following sections.
 
 ### DLL Algorithm
-**DLL** is a concept like the **Ethereum** and **Bitcoin** networks. in **DLL** there is also a stream of objects that needs to be calculated for a reward. In this concept, each **DEX** is a subpool (**subpool**) with **Takers** users who can execute orders entering the subpool (**subpool**), for which **DEX** receives an award in the form of commission and may, at its discretion, share this reward with its users.
+**DLL** is a concept like the **Ethereum** and **Bitcoin** networks. In **DLL** there is also a stream of objects that needs to be calculated for a reward. In this concept, each **DEX** is a subpool with **Takers** users who can execute orders entering the subpool, for which **DEX** receives an award in the form of commission and may, at its discretion, share this reward with its users.
 
 Each product that uses **Excalibur _** protocol for exchange and wants to connect to **DLL** must add the address of the admin wallet to the smart protocol contract. This address will identify the product in the global pool. Further, each **DEX** that participates in the global pool will sign each order created on this **DEX** using the address that was previously registered in the contract. Thus, when executing an order, you can always track which **DEX** it was created and limit the use of the global pool to **DEX** which is registered in it.
 
