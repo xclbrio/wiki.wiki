@@ -22,7 +22,7 @@ At this stage, we give a review on the sequence of steps that are basic for the 
 ### 2.1 Order organization
 Each order is a data array, which consists of order parameters, hash and **Maker’s** subscript. All the parameters are combined and hashed by using the **sha3 ()** function, then **Maker** signs the created hash order by using its private key. 
 
-#### 2.1.1 Order scheme
+### 2.1.1 Order scheme
 This data scheme allows both parties of the transaction to exchange orders with each other directly by using any convenient means of communication.
 
 Below is the order data scheme:
@@ -42,12 +42,12 @@ Below is the order data scheme:
 | sig  |  string | Off-chain signature output |
 
 
-#### 2.1.2 Translated orders
+### 2.1.2 Translated orders
 For creating liquidity, there must be public platforms where both buyers and sellers can base orders and execute them. Those places are decentralized exchanges (**DEX**), which unite all orders of its pool and transmit them to **Taker’s**. Apart from creating order books and visualization of the trades’ statistics, creators of **DEX** has an opportunity to imply their own operational fees. **DEX** is not finishing transactions on behalf of the market’s participants – it is done by participants themselves. 
 
 ### 2.2 Smart contract
 The protocol of exchange is implemented as part of a smart contract on Ethereum blockchain - an **open source**, which does not charge any additional fees, except the gas cost on Ethereum network. Smart contract is written on **Solidity** language.
-#### 2.2.1 Check of subscript
+### 2.2.1 Check of subscript
 Smart-contract of the exchange checks subscript of **Maker** with **ecRecover()** function, which takes hash and subscript as arguments and gives back a public key, which creates a subscript.
 
 If the open key which turns back to **ecRecover** coincide with **Maker’s** subscript, the subscript is veritable. 
@@ -57,7 +57,7 @@ address publicKey = ecrecover(hash, signature(hash_));
 if (ecrecover(sha3("\x19Ethereum Signed Message:\n32", hash_),v_,r_,s_) != maker_) throw;
 ```
 
-#### 2.2.2 Full and partial execution of orders
+### 2.2.2 Full and partial execution of orders
 Smart-contract of protocol keeps information about each former order for preventing multiple performing of the same order. The links are kept in the structure of data, which compares 32-bites hash and Boolean value, which refers to the order’s condition. The probability of a hash concurrence in two different orders is almost zero.
 
 **Taker** can partially execute the order. Several partial “performances” can be done on one order if the amount of “partial executions” does not exceed the total amount of the placed order:
@@ -67,7 +67,7 @@ Total units of tokenA to be filled (valueFill ≤ valueA)
 ```
 
 
-#### 2.2.3 Validity
+### 2.2.3 Validity
 Validity of order is defined by **Maker** at the moment of subscripting the order. Time within the limits of **EVM** is set by the timestamps of the blocks, which are changed each time a new block is extracted.
 
 ```
@@ -76,7 +76,7 @@ web3.eth.getBlockNumber()
 
 Thus, the expiration status of the order does not depend on the time when **Taker**  transmits intention to execute an order, but depends on the time when the miner performs the function in EVM.
 
-#### 2.2.4 Cancel orders
+### 2.2.4 Cancel orders
 An unfulfilled order can be canceled by **Maker** through the cancellation feature in the smart contract.
 The **Cancel ()** function collates the hash order with the maximum order value (**valueA**) in the **orderFills** dictionary, preventing subsequent execution. Cancellation of the order costs gas and, therefore, the cancellation function is a kind of backup mechanism which works in case if any condition for the execution of the order can not be followed or the cancellation of the order that was placed previously.
 
