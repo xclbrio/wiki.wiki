@@ -8,7 +8,7 @@ NOTE: Documentation will receive updates along with library updates.
     * [Adding excaliburjs.js](#adding-excaliburjsjs)
     * [Importing into a project](#importing-into-a-project)
 * [List of methods](#list-of-methods)
-    * [Class constructor](#class-constuctor)
+    * [Class constructor](#class-constructor)
     * [Getting an account by it's index](#getting-an-account-by-its-index)
     * [Deposit ETH](#deposit-eth)
     * [Withdraw ETH](#withdraw-eth)
