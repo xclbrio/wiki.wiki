@@ -13,6 +13,7 @@
   * [DLL Algorithm](#DLL-Algorithm)
   * [Maker Motivation System](#Maker-Motivation-System)
 - [KYC Algorithm](#KYC-Algorithm)
+- [References](#References)
 
 ## Abstract
 The document gives description for **Excalibur_** protocol, intended for exchange security/utility tokens of **ERC20** standard, which fulfills the **KYC** requirements and creates unified decentralized liquidity pool. The protocol is an open source, which is spread under the **Apache-2.0** license and contains the basic functional for decentralized trading. This release of the protocol gives an opportunity of using it for developing any decentralized application in networks which supports smart contracts **Solidity**. The major goal of developing this protocol is to provide legal and convenient exchange of **utility** and **security** assets.
@@ -166,3 +167,8 @@ For the official launch, each **DEX** must obtain a license for the exchange in 
 The basic implementation of this approach is to request and properly store the data provided by the user. All data are signed by a notary and can be claimed by state authorities in case of any disputable issues concerning the user’s activities at the decentralized site. Thus **DEX** is not responsible for the actions of the user and may transfer the proceedings to the appropriate authority.
 
 At the moment, **KYC** model is under development and will be added to version **Excalibur_ 2.0**
+
+## References
+1. https://www.reddit.com/r/EtherDelta/comments/6kdiyl/smart_contract_overview/
+1. https://media.consensys.net/state-of-decentralized-exchanges-2018-276dad340c79
+1. https://medium.com/totle/decentralized-exchanges-three-types-that-will-be-essential-for-the-crypto-economy-91461b330f50
