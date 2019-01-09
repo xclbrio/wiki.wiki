@@ -358,6 +358,7 @@ Parameters:
 - signature - String: Allows you to specify signature.
 - tokenValue - Number: Allows you to specify token value.
 - etherValue - String: Allows you to specify ether value.
+- tokenPair - String: Allows you to specify a pair of exchange tokens.
 - getHash - Function: Callback, return hash.
 
 ### Cancel cryptocurrency buy or sell order without MetaMask
