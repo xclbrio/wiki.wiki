@@ -149,15 +149,14 @@ The commission that the global pool charges with **DEX** is calculated by using 
 ![text](https://github.com/ilyakmet/excaliburUI/blob/v0.1-dev/assets/formula.svg)
 
 where:
-- Pool A actual Fee – a current commission set by the EXC protocol for / DEX A application
-- MakerFee – a commission rate applied by the EXC protocol for Makers operations 
-- TakerFee -  the commission rate applied by the EXC protocol for Takers operations 
-- dexAMakerVolume –liquidity Maker type operations done by / DEX A application during the estimated period
-- dexATakerVolume –liquidity Taker type operations done by / DEX A application during the estimated period
-- PoolMakerVolume - total amount of operations of liquidity Maker type processed by EXC protocol
-- PoolTakerVolume – total amount of operations of liquidity Taker type processed by EXC protocol
-- dexATotalVolume – total amount of all transactions done by the / DEX A application during the estimated period 
-- poolTotalVolume – total amount of all transactions processed by EXC protocol during the estimated period 
+- **MakerFee** – a commission rate applied by the EXC protocol for Makers operations 
+- **TakerFee** -  the commission rate applied by the EXC protocol for Takers operations 
+- **dexAMakerVolume** –liquidity Maker type operations done by / DEX A application during the estimated period
+- **dexATakerVolume** –liquidity Taker type operations done by / DEX A application during the estimated period
+- **PoolMakerVolume** - total amount of operations of liquidity Maker type processed by EXC protocol
+- **PoolTakerVolume** – total amount of operations of liquidity Taker type processed by EXC protocol
+- **dexATotalVolume** – total amount of all transactions done by the / DEX A application during the estimated period 
+- **poolTotalVolume** – total amount of all transactions processed by EXC protocol during the estimated period 
 
 
 From the formula it can be seen that the more liquidity that **DEX** provides, the less commission the global pool charges on this **DEX**.
