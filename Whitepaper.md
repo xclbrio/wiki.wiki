@@ -158,6 +158,17 @@ where:
 - **dexATotalVolume** – total amount of all transactions done by the / DEX A application during the estimated period 
 - **poolTotalVolume** – total amount of all transactions processed by EXC protocol during the estimated period 
 
+Proposed algorithm provides an opportunity to take into consideration all key attributes of applications connected to the general pool of liquidity / DEX:
+total contribution of each particular source of liquidity formation to the general exchange pool, and specificity of its participation as creator or user offered by liquidity pool. 
+Below is a schematic example of determining the current value of the commission for an application / DEX connecting to the liquidity pool:
+
+| EXC general FEE total including | 0,1% of exchange Volume |
+|----------|:-------------:|
+| EXC Maker FEE | 0,01% |
+| EXC Maker FEE | 0,09% |
+
+Applications / DEX connected to the protocol and the characteristics of their operational work:
+
 
 From the formula it can be seen that the more liquidity that **DEX** provides, the less commission the global pool charges on this **DEX**.
 **EXL** token holders can set the price of connection to the global pool, which is calculated and paid in **EXL** equivalent. In order to pay for connection to the global pool, you need to send tokens to the protocol contract when registering the product address (for more information about the address, see [`DLL Algoritm`](https://github.com/xclbrio/wiki/wiki/Whitepaper#dll-algorithm)). **These tokens are burned and therefore stop turning over the network.**
