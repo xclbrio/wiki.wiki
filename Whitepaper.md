@@ -14,6 +14,7 @@
   * [Maker Motivation System](#Maker-Motivation-System)
 - [KYC Algorithm](#KYC-Algorithm)
 - [References](#References)
+- [References](#References)
 
 ## Abstract
 The document gives description for **Excalibur_** protocol, intended for exchange security/utility tokens of **ERC20** standard, which fulfills the **KYC** requirements and creates unified decentralized liquidity pool. The protocol is an open source, which is spread under the **Apache-2.0** license and contains the basic functional for decentralized trading. This release of the protocol gives an opportunity of using it for developing any decentralized application in networks which supports smart contracts **Solidity**. The major goal of developing this protocol is to provide legal and convenient exchange of **utility** and **security** assets.
@@ -143,9 +144,21 @@ The token is distributed once in a certain period of time according to a princip
 
 The commission that the global pool charges with **DEX** is calculated by using the formula:
 
-```
-[FORMULA]
-```
+
+
+![text](https://github.com/ilyakmet/excaliburUI/blob/v0.1-dev/assets/formula.svg)
+
+where:
+- Pool A actual Fee – a current commission set by the EXC protocol for / DEX A application
+- MakerFee – a commission rate applied by the EXC protocol for Makers operations 
+- TakerFee -  the commission rate applied by the EXC protocol for Takers operations 
+- dexAMakerVolume –liquidity Maker type operations done by / DEX A application during the estimated period
+- dexATakerVolume –liquidity Taker type operations done by / DEX A application during the estimated period
+- PoolMakerVolume - total amount of operations of liquidity Maker type processed by EXC protocol
+- PoolTakerVolume – total amount of operations of liquidity Taker type processed by EXC protocol
+- dexATotalVolume – total amount of all transactions done by the / DEX A application during the estimated period 
+- poolTotalVolume – total amount of all transactions processed by EXC protocol during the estimated period 
+
 
 From the formula it can be seen that the more liquidity that **DEX** provides, the less commission the global pool charges on this **DEX**.
 **EXL** token holders can set the price of connection to the global pool, which is calculated and paid in **EXL** equivalent. In order to pay for connection to the global pool, you need to send tokens to the protocol contract when registering the product address (for more information about the address, see [`DLL Algoritm`](https://github.com/xclbrio/wiki/wiki/Whitepaper#dll-algorithm)). **These tokens are burned and therefore stop turning over the network.**
@@ -167,7 +180,7 @@ For the official launch, each **DEX** must obtain a license for the exchange in 
 The basic implementation of this approach is to request and properly store the data provided by the user. All data are signed by a notary and can be claimed by state authorities in case of any disputable issues concerning the user’s activities at the decentralized site. Thus **DEX** is not responsible for the actions of the user and may transfer the proceedings to the appropriate authority.
 
 At the moment, **KYC** model is under development and will be added to version **Excalibur_ 2.0**
-
+##
 ## References
 1. https://www.reddit.com/r/EtherDelta/comments/6kdiyl/smart_contract_overview/
 1. https://media.consensys.net/state-of-decentralized-exchanges-2018-276dad340c79
