@@ -169,6 +169,14 @@ Below is a schematic example of determining the current value of the commission 
 
 Applications / DEX connected to the protocol and the characteristics of their operational work:
 
+| Indicators  |      Maker Volume      |  Taker Volume | Total Volume | Pool Maker Volume/Maker Volume | Pool Taker Volume/Taker Volume|
+|----------|:-------------:|------:|------: |-----: |-----: |
+| Pool A | 10 | 75 | 85 | 0,05 | 0,375 |
+| Pool B | 20 | 5 | 25 | 0,1 | 0,025 |
+| Pool C | 70 | 20 | 90 | 0,35 | 0,1 |
+| Pool D | 50 | 100 | 150 | 0,25 | 0,5 |
+| Pool E | 50 | 0 | 50 | 0,25 | 0 |
+| Total Volume | 200 | 200 | 400 | 1,00 | 1,00 |
 
 From the formula it can be seen that the more liquidity that **DEX** provides, the less commission the global pool charges on this **DEX**.
 **EXL** token holders can set the price of connection to the global pool, which is calculated and paid in **EXL** equivalent. In order to pay for connection to the global pool, you need to send tokens to the protocol contract when registering the product address (for more information about the address, see [`DLL Algoritm`](https://github.com/xclbrio/wiki/wiki/Whitepaper#dll-algorithm)). **These tokens are burned and therefore stop turning over the network.**
