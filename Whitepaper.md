@@ -178,6 +178,17 @@ Applications / DEX connected to the protocol and the characteristics of their op
 | Pool E | 50 | 0 | 50 | 0,25 | 0 |
 | Total Volume | 200 | 200 | 400 | 1,00 | 1,00 |
 
+Fee estimation approach based on EXC Pool formula:
+
+| Sources  |      Maker Fee      |  Taker Fee | Pool Maker Volume / EXC Maker Volume | Pool Taker Volume / EXC Taker Volume | DEX fee total based upon formula (Pool actual Fee)|
+|----------|:-------------:|------:|------: |-----: |-----: |
+| Pool A | 0,01% | 0,09% | 0,05 | 0,375 | 0,161176% = (0,01% х 0,05 + 0,09% х 0,375 ) / (85 /400)|
+| Pool B | 0,01% | 0,09% | 0,1 | 0,025 | 0,052000% = (0,01% х 0,1 + 0,09% х 0,025 ) / (25 /400) |
+| Pool C | 0,01% | 0,09% | 0,35 | 0,1 | 0,055556% = (0,01% х 0,35 + 0,09% х 0,1 ) / (90 /400) |
+| Pool D | 0,01% | 0,09% | 0,25 | 0,5 | 0,126667% = (0,01% х 0,25 + 0,09% х 0,5 ) / (150 /400) |
+| Pool E | 0,01% | 0,09% | 0,25 | 0 | 0,020000% = (0,01% х 0,25 + 0,09% х 0 ) / (50 /400) |
+| Total | | | | | |
+
 From the formula it can be seen that the more liquidity that **DEX** provides, the less commission the global pool charges on this **DEX**.
 **EXL** token holders can set the price of connection to the global pool, which is calculated and paid in **EXL** equivalent. In order to pay for connection to the global pool, you need to send tokens to the protocol contract when registering the product address (for more information about the address, see [`DLL Algoritm`](https://github.com/xclbrio/wiki/wiki/Whitepaper#dll-algorithm)). **These tokens are burned and therefore stop turning over the network.**
 
