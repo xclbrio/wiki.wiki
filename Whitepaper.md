@@ -169,7 +169,7 @@ Below is a schematic example of determining the current value of the commission 
 
 Applications / DEX connected to the protocol and the characteristics of their operational work:
 
-| Indicators  |      Maker Volume      |  Taker Volume | Total Volume | Pool Maker Volume/Maker Volume | Pool Taker Volume/Taker Volume|
+| Indicators  |      Maker Volume      |  Taker Volume | Total Volume | DEX Maker Volume/Maker Volume | DEX Taker Volume/Taker Volume|
 |----------|:-------------:|------:|------: |-----: |-----: |
 | DEX A | 10 | 75 | 85 | 0,05 | 0,375 |
 | DEX B | 20 | 5 | 25 | 0,1 | 0,025 |
@@ -180,7 +180,7 @@ Applications / DEX connected to the protocol and the characteristics of their op
 
 Fee estimation approach based on EXC Pool formula:
 
-| Sources  |      Maker Fee      |  Taker Fee | Pool Maker Volume / EXC Maker Volume | Pool Taker Volume / EXC Taker Volume | DEX fee total based upon formula (Pool actual Fee)|
+| Sources  |      Maker Fee      |  Taker Fee | DEX Maker Volume / EXC Maker Volume | DEX Taker Volume / EXC Taker Volume | DEX fee total based upon formula (DEX actual Fee)|
 |----------|:-------------:|------:|------: |-----: |-----: |
 | DEX A | 0,01% | 0,09% | 0,05 | 0,375 | 0,161176% = (0,01% х 0,05 + 0,09% х 0,375 ) / (85 /400)|
 | DEX B | 0,01% | 0,09% | 0,1 | 0,025 | 0,052000% = (0,01% х 0,1 + 0,09% х 0,025 ) / (25 /400) |
