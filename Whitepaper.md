@@ -14,7 +14,6 @@
   * [Maker Motivation System](#Maker-Motivation-System)
 - [KYC Algorithm](#KYC-Algorithm)
 - [References](#References)
-- [References](#References)
 
 ## Abstract
 The document gives description for **Excalibur_** protocol, intended for exchange security/utility tokens of **ERC20** standard, which fulfills the **KYC** requirements and creates unified decentralized liquidity pool. The protocol is an open source, which is spread under the **Apache-2.0** license and contains the basic functional for decentralized trading. This release of the protocol gives an opportunity of using it for developing any decentralized application in networks which supports smart contracts **Solidity**. The major goal of developing this protocol is to provide legal and convenient exchange of **utility** and **security** assets.
