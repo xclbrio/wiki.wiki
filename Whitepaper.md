@@ -66,19 +66,19 @@ View the order data scheme below:
 
 
 #### Translated Orders
-For creating liquidity, there must be public platforms where both buyers and sellers can base orders and execute them. Those places are decentralized exchanges (**DEX**), which unite all orders of its pool and transmit them to **Taker’s**. Apart from creating order books and visualization of the trades’ statistics, creators of **DEX** has an opportunity to imply their own operational fees. **DEX** is not finishing transactions on behalf of the market’s participants – it is done by participants themselves. 
+In order to create liquidity, there must be public platforms where both buyers and sellers can base and execute orders.  These platforms are decentralized exchanges (**DEX**), which can unite all orders of its pool and transmit them to **Takers**.  Aside from creating order books and visualizations of the trades’ statistics, creators of **DEX** have the opportunity to apply their own operational fees.  **DEX** is not completing transactions on the behalf of market participants - this is done by participants themselves. 
 
 <p align="center">
   <img src="https://github.com/xclbrio/styleGuide/blob/master/translatedOrders.svg">
 </p>
 
 ### Smart Contract
-The protocol of exchange is implemented as part of a smart contract on Ethereum blockchain - an **open source**, which does not charge any additional fees, except the gas cost on Ethereum network. Smart contract is written on **Solidity** language.
+The protocol of an exchange is implemented through the use of smart contracts on the **Ethereum** blockchain- an **open source**, which does not charge any additional fees, with the exception of gas cost on the **Ethereum** network.  Smart contracts are written in **Solidity** language.
 
-#### Check Of Signature
-Smart-contract of the exchange checks signature of **Maker** with **ecRecover()** function, which takes hash and signature as arguments and gives back a public key, which creates a signature.
+#### Signature Verification
+A smart-contract of the exchange checks the signature of **Maker** with the **ecRecover()** function, which takes both **hash** and **signature** as arguments and give back a **public key**, which creates a signature.
 
-If the open key which turns back to **ecRecover** coincide with **Maker’s** signature, the signature is veritable. 
+If the open key which turns back to **ecRecover** coincides with **Maker** signature, it is veritable. 
 ```
 address publicKey = ecrecover(hash, signature(hash_));
 
