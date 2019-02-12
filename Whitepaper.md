@@ -114,18 +114,19 @@ As a rule, **Makers** should avoid transactions in the blockchain, setting the e
 ## Decentralized Liquidity Layer
 As the protocol **Excalibur_** contains a single standard of the order’s object, all products launched on the protocol will generate a large number of orders of one standard, which allows one **DEX** to provide users with orders created on other **DEXs**. This allows for the possibility of implementing a single global liquidity pool (**Decentralized Liquidity Layer**, **DLL**), which can be connected by any product using the **Excalibur_** protocol.
 
-**DLL** is a decentralized (P2P) peer-to-peer network that runs above the main network **Ethereum**, and instantly allows the receipt of data on newly generated orders from each network node. **DEX** can independently filter orders and decide which ones to show on its site. This solution allows the increase of the level of liquidity of any (even just launched) **DEX**, with a smaller audience.
+**DLL** is a decentralized (P2P) peer-to-peer network that runs above the main network **Ethereum**, and instantly allows the receipt of data on newly generated orders from each network node. DEX can independently filter orders and decide which ones to show on its site. This solution allows the increase of the level of liquidity of any (even just launched) **DEX**, with a smaller audience.
 
 <p align="center">
   <img src="https://github.com/xclbrio/styleGuide/blob/master/decentralizedLiquidityLayer.svg">
 </p>
 
-Proceeding from the aforementioned liquidity problem, usage of **DLL** implies charges as a percentage of the commission for each **DEX** in the pool. This measure is necessary to motivate the creation of total liquidity, which will be described in the following sections.
+Proceeding from the aforementioned liquidity problem, usage of **DLL** implies charges as a percentage of the commission for each **DEX** in the pool. This measure is necessary to motivate the creation of total **liquidity**, which will be described in the following sections.
 
 ### DLL Algorithm
-**DLL** is a concept like the **Ethereum** and **Bitcoin** networks. In **DLL** there is also a stream of objects that needs to be calculated for a reward. In this concept, each **DEX** is a subpool with **Takers** users who can execute orders entering the subpool, for which **DEX** receives an award in the form of commission and may, at its discretion, share this reward with its users.
+**DLL** is a concept like the **Ethereum** and **Bitcoin** networks. In **DLL** there is also a stream of objects that need to be calculated for a reward. In this concept, each **DEX** is a subpool with **Takers** users who can execute orders entering the subpool, for which **DEX** receives an award in the form of commission and may, at its discretion, share this reward with its users.
 
-Each product that uses **Excalibur _** protocol for exchange and wants to connect to **DLL** must add the address of the admin wallet to the smart protocol contract. This address will identify the product in the global pool. Further, each **DEX** that participates in the global pool will sign each order created on this **DEX** using the address that was previously registered in the contract. Thus, when executing an order, you can always track which **DEX** it was created and limit the use of the global pool to **DEX** which is registered in it.
+
+Each product that uses **Excalibur_ protocol** for exchange and wants to connect to **DLL** must add the address of the admin wallet to the smart protocol contract. This address will identify the product in the global pool. Further, each DEX that participates in the global pool will sign each order created on this **DEX** using the address that was previously registered in the contract. Thus, when executing an order, you can always track which **DEX** it was created from and limit the use of the global pool to **DEX** which are registered in it.
 
 > (* Connection to the global pool may require the introduction of a certain number of tokens **EXL** if the community of holders establishes such condition. Token description **EXL** can be found in the following sections).
 
@@ -135,16 +136,16 @@ If the product is not registered in the global pool, it is still able to connect
 if (dexMakerAddress_ != dexTakerAddress_ && confirmedDllDex[dexMakerAddress_]) throw;
 ```
 
-Thus, those **DEX** that are not registered in **DLL** can only execute own orders, i.e., those created by their local users.
+Thus, any **DEX** that is not registered in DLL can only execute their own orders, i.e., those created by their local users.
 
 ### Maker Motivation System
-Each **DEX** pays a certain percentage of commissions while using **DLL**. This fee is sent to a special contract **Storage** which provides a protocol token **EXL**.
+Each **DEX** pays a certain percentage of commissions while using **DLL**. This fee is sent to a special contract **Storage** which provides a protocol token **stn**.
 
 Each token holder has a part of **Storage** assets proportional to the number of holder tokens. The holder can exchange their tokens at any time for a part of the assets that are in **Storage**.
 
-The token is distributed once in a certain period of time according to a principle similar to **EOS ICO**, where once in a period a limited number of tokens were distributed among the participants in proportion to their nested part in **ETH**. **EXL** token is distributed between **DEX**, which participate in the global pool, in proportion to the volume of trades held in the global pool. The more orders signed by a specific **DEX** will be executed in a period, the more tokens will be received by this **DEX** at the time of distribution of tokens during this period.
+The token is distributed once in a certain period of time according to a principle similar to **EOS** ICO, where once in a period, a limited number of tokens were distributed among the participants in proportion to their nested part in ETH. **STN** token is distributed between **DEX** that participate in the global pool, in proportion to the volume of trades held in the global pool. The more orders signed by a specific **DEX** and executed in a period, the more tokens will be received by this **DEX** at the time of distribution of tokens.
 
-The commission that the global pool charges with **DEX** is calculated by using the formula:
+The commission that the global pool charges with **DEX** is calculated by using the following formula where:
 
 
 
@@ -160,9 +161,7 @@ where:
 - **dexATotalVolume** – total amount of all transactions done by the / DEX A application during the estimated period 
 - **poolTotalVolume** – total amount of all transactions processed by EXC protocol during the estimated period 
 
-Proposed algorithm provides an opportunity to take into consideration all key attributes of applications connected to the general pool of liquidity / DEX:
-total contribution of each particular source of liquidity formation to the general exchange pool, and specificity of its participation as creator or user offered by liquidity pool. 
-Below is a schematic example of determining the current value of the commission for an application / DEX connecting to the liquidity pool:
+The proposed algorithm provides the opportunity to take into consideration all key attributes of applications connected to the general pool of liquidity/**DEX**: total contribution of each particular source of liquidity formation to the general exchange pool, and specificity of its participation as creator or user offered by liquidity pool.  Below is a sample schematic of determining current value of commissions for an application/DEX connected to the liquidity pool.
 
 | EXC general FEE total including | 0,1% of exchange Volume |
 |----------|:-------------:|
@@ -191,30 +190,29 @@ Fee estimation approach based on EXC Pool formula:
 | DEX E | 0,01% | 0,09% | 0,25 | 0 | 0,020000% = (0,01% х 0,25 + 0,09% х 0 ) / (50 /400) |
 | Total | | | | | |
 
-According to submitting data, we see that the aggregate fee set by the protocol in the amount of 0.1% of the exchange volume for the period is going to be distributed between its individual applications / DEX according to their contribution and role into the formation and use of total pool liquidity in the following sequence:
+According to submitted data, we see that the aggregate fee set by the protocol in the amount of 0.1% of the exchange volume for the period is going to be distributed between its individual applications / DEX according to their contribution and role into the formation and use of total pool liquidity in the following sequence:
 
 **EXC Total Fee income** = SUMM (**DEX A actual Fee** x **DEX A Total Volume** + **DEX В actual Fee** x **DEX В Total Volume** + **DEX С actual Fee** x **DEX С Total Volume** + **DEX D actual Fee** x **DEX D Total Volume** + **DEX E actual Fee** x **DEX E Total Volume**)
 
-From the formula it can be seen that the more liquidity that **DEX** provides, the less commission the global pool charges on this **DEX**.
-**EXL** token holders can set the price of connection to the global pool, which is calculated and paid in **EXL** equivalent. In order to pay for connection to the global pool, you need to send tokens to the protocol contract when registering the product address (for more information about the address, see [`DLL Algoritm`](https://github.com/xclbrio/wiki/wiki/Whitepaper#dll-algorithm)). **These tokens are burned and therefore stop turning over the network.**
+From the formula, we that the more liquidity a **DEX** provides, the less commission the global pool charges this **DEX**. **STN** token holders can set the price of connection to the global pool, which is calculated and paid in **STN** equivalent. In order to pay for connection to the global pool, you need to send tokens to the protocol contract when registering the product address (for more information about the address, see [`DLL Algoritm`](https://github.com/xclbrio/wiki/wiki/Whitepaper#dll-algorithm)). **These tokens are burned and therefore, stop turning over on the network.**
 
 With the help of the **EXL** token, holders can vote for:
 * The duration of the liquidity calculation period, i.e., determine when the next token emission will occur.
-* The number of tokens in the issue.
-* The minimum percentage of the commission that must take **DEX** participating in the pool from its users who create orders.
+* The number of tokens in a given issue.
+* The minimum percentage of commissions that a participating **DEX** takes from its users who create orders.
 * Change the commission of the global pool.
-* Change the cost of access to the global pool. It is calculated in **EXL** tokens.
+* Change the cost of access to the global pool. (Calculated in **STN** tokens)
 
-Therefore, the **EXL** token community completely controls the future token.
+Therefore, the **STN** token community completely controls the token.
 
 ## KYC Algorithm
-As mentioned above, we believe that a decentralized exchange of assets should meet the standards **KYC**, which does not allow the do an exchange without the risk of violating the laws of a state.
+As mentioned above, we believe that a decentralized exchange of assets should meet **KYC** standards, which would ensure all trades are done without the risk of violating the laws of a state.
 
-For the official launch, each **DEX** must obtain a license for the exchange in its location and a list of rules that interact with customers. Our protocol will help to simplify the procedure of verification of users, which will reduce the cost of developing **DEX** and the chance of losing a license due to illegal actions of customers of the exchange.
+For the official launch, each **DEX** must obtain a license for the exchange in its location and a list of rules that for their user interactions. Our protocol will help simplify the procedure of verification of users, which will reduce the cost of developing **DEX** and the chance of losing a license due to illegal actions of customers of the exchange.
 
-The basic implementation of this approach is to request and properly store the data provided by the user. All data are signed by a notary and can be claimed by state authorities in case of any disputable issues concerning the user’s activities at the decentralized site. Thus **DEX** is not responsible for the actions of the user and may transfer the proceedings to the appropriate authority.
+The basic implementation of this approach is to request and properly store the data provided by the user. All data are signed by a notary and can be claimed by state authorities in the event of any disputable issues concerning the user’s activities at the decentralized site. Thus, **DEX** is not responsible for the actions of the user and may transfer the proceedings to the appropriate authority.
 
-At the moment, **KYC** model is under development and will be added to version **Excalibur_ 2.0**
+Currently, the **KYC** model is under development and is slated to be released on version: **Excalibur_ 2.0**.
 ##
 ## References
 1. https://www.reddit.com/r/EtherDelta/comments/6kdiyl/smart_contract_overview/
