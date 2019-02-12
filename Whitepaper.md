@@ -42,12 +42,13 @@ Here we  give a review of the sequence of basic steps for the exchange of tokens
 7. Contract **DEX** verifies **Maker`s** signature, checks data, verifies that the execution of the order has not expired, and finally, checks that the order has not been executed by someone else. In the event that all necessary conditions are met, the contract exchanges tokens between the two parties according to the specified rate.
 
 ### Order Organization
-Each order is a data array, which consists of order parameters, hash and **Maker’s** signature. All the parameters are combined and hashed by using the **sha3 ()** function, then **Maker** signs the created hash order by using its private key. 
+Each order is a data array, which consists of order parameters, hash, and **Maker** signature.  All parameters are combined and hashed by using the **sha3()** function, and then the maker signs the order using their private key.
+ 
 
 #### Order Scheme
-This data scheme allows both parties of the transaction to exchange orders with each other directly by using any convenient means of communication.
+This data scheme allows both parties of a transaction to exchange orders with each other directly through any convenient means of communication. 
 
-Below is the order data scheme:
+View the order data scheme below:
 
 | Name | Type | Description |
 |---|---|---|
