@@ -86,9 +86,10 @@ if (ecrecover(sha3("\x19Ethereum Signed Message:\n32", hash_),v_,r_,s_) != maker
 ```
 
 #### Full And Partial Execution Of Orders
-Smart-contract of protocol keeps information about each former order for preventing multiple performing of the same order. The links are kept in the structure of data, which compares 32-bites hash and Boolean value, which refers to the order’s condition. The probability of a hash concurrence in two different orders is almost zero.
+The smart-contract of the protocol keeps information about each former order for the prevention of multiple performance of the same order.  Links are kept in the structure of data, which compares **32-bit hash** and **Boolean value**, which refers to the order’s condition.  The probability of a hash concurrence in two different orders is virtually zero.
 
-**Taker** can partially execute the order. Several partial “performances” can be done on one order if the amount of “partial executions” does not exceed the total amount of the placed order:
+**Taker** can partially execute an order.  Several partial “performances” can be done on a single order as long as the amount of “partial executions” does not exceed the total amount of the placed order:  
+
 
 ```
 Total units of tokenA to be filled (valueFill ≤ valueA)
@@ -96,30 +97,30 @@ Total units of tokenA to be filled (valueFill ≤ valueA)
 
 
 #### Validity
-Validity of order is defined by **Maker** at the moment of signaturing the order. Time within the limits of **EVM** is set by the timestamps of the blocks, which are changed each time a new block is extracted.
+Validity of an order is defined by **Maker** at the moment of signing the order.  Time within the limits of **EVM** is set by timestamps of the blocks, which are changed each time a new block is extracted. 
 
 ```
 web3.eth.getBlockNumber()
 ```
 
-Thus, the expiration status of the order does not depend on the time when **Taker**  transmits intention to execute an order, but depends on the time when the miner performs the function in EVM.
+Thus, the expiration status of the order does not depend on the time **Taker** transmits intention to execute an order, but is dependent on the time when the miner performs the function in **EVM**.
 
 #### Cancel Orders
-An unfulfilled order can be canceled by **Maker** through the cancellation feature in the smart contract.
-The **Cancel()** function collates the hash order with the maximum order value (**valueA**) in the **orderFills** dictionary, preventing subsequent execution. Cancellation of the order costs gas and, therefore, the cancellation function is a kind of backup mechanism which works in case if any condition for the execution of the order can not be followed or the cancellation of the order that was placed previously.
+An unfulfilled order can be canceled by **Maker** through the cancellation feature in the smart contract. The **Cancel()** function collates the hash order with the maximum order value **(valueA)** in the **orderFills** dictionary, preventing subsequent execution. Cancellation of an order costs gas and so, the cancellation function is a kind of backup mechanism which works in the event that any condition for the execution of the order can not be met or the order was previously canceled.
 
-As a rule, **Makers** should avoid transactions in the blockchain, setting the expiration time of the order in accordance with the frequency, that they intend to update their orders. One of the problems with this approach is that it can create situations where the manufacturer is trying to cancel its order at the same time which **Taker** is trying to execute the same warrant. One of the two sides of the deal will fail by wasting gas, depending on the sequence in which the two transactions are processed by the miner. Uncertainty regarding the sequence in which transactions are extracted can sometimes lead to undesirable results. This uncertainty may increase if the blockchain **Ethereum** experiences a significant lag in the processing of pending transactions.
+As a rule, **Makers** should avoid transactions in the blockchain, setting the expiration time of the order in accordance with the frequency they intend to update their orders. One of the problems with this approach is that it can create situations where the manufacturer is trying to cancel its order at the same time **Taker** is trying to execute the same warrant. One of the two sides of the deal will fail and waste gas, depending on the sequence in which the two transactions are processed by the miner. Uncertainty regarding the sequence in which transactions are extracted can sometimes lead to undesirable results. This uncertainty may increase if the blockchain **Ethereum** experiences a significant lag in the processing of pending transactions.
+
 
 ## Decentralized Liquidity Layer
-As the protocol **Excalibur _** contains a single standard of the order’s object, all products launched on the protocol will generate a large number of orders of one standard, which allows one **DEX** to provide users with orders created on others **DEX**. Thus, it is possible to implement a single global liquidity pool (**Decentralized Liquidity Layer**, **DLL**), which can be connected by any product using the **Excalibur _** protocol.
+As the protocol **Excalibur_** contains a single standard of the order’s object, all products launched on the protocol will generate a large number of orders of one standard, which allows one **DEX** to provide users with orders created on other **DEXs**. This allows for the possibility of implementing a single global liquidity pool (**Decentralized Liquidity Layer**, **DLL**), which can be connected by any product using the **Excalibur_** protocol.
 
-**DLL** is a decentralized (**P2P**) peer-to-peer network that runs above the main network **Ethereum**, and instantly allows to receive data on new generated orders from each network node. **DEX** can independently filter orders and decide which ones to show on its site. This solution allows to increase the level of liquidity at any, even just launched **DEX**, which has a small audience.
+**DLL** is a decentralized (P2P) peer-to-peer network that runs above the main network **Ethereum**, and instantly allows the receipt of data on newly generated orders from each network node. **DEX** can independently filter orders and decide which ones to show on its site. This solution allows the increase of the level of liquidity of any (even just launched) **DEX**, with a smaller audience.
 
 <p align="center">
   <img src="https://github.com/xclbrio/styleGuide/blob/master/decentralizedLiquidityLayer.svg">
 </p>
 
-Proceeding from the mentioned above liquidity problem, usage of **DLL** implies charges as a percentage of the commission for each **DEX** in the pool. This measure is necessary to motivate the creation of total liquidity, which will be described in the following sections.
+Proceeding from the aforementioned liquidity problem, usage of **DLL** implies charges as a percentage of the commission for each **DEX** in the pool. This measure is necessary to motivate the creation of total liquidity, which will be described in the following sections.
 
 ### DLL Algorithm
 **DLL** is a concept like the **Ethereum** and **Bitcoin** networks. In **DLL** there is also a stream of objects that needs to be calculated for a reward. In this concept, each **DEX** is a subpool with **Takers** users who can execute orders entering the subpool, for which **DEX** receives an award in the form of commission and may, at its discretion, share this reward with its users.
