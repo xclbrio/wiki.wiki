@@ -22,24 +22,24 @@ This document discusses the **Excalibur_ protocol** which allows for the exchang
 ## Introduction
 Presently, decentralized exchange offers full transparency of processes and the possibility of asset exchange without the need for any third parties.  Thus, decentralized exchange strongly transforms the existing exchange market.  Each user of a cryptocurrency wallet can use exchanges without registration, without going through **KYC** procedures, and without paying state taxes.  Despite the offered advantages, decentralized exchanges existing today only constitute a small percentage of the total exchange of cryptocurrency assets.  It is our opinion that there are several key problems that need to be solved in order for decentralized exchanges to be accepted in most geographic locations and replace centralized exchanges: 
 
-1. **Stimulation of market making** - Absence of the system that can stimulate decentralized trades leads to significant decrease of the traders interest in decentralized platforms. Therefore, it is necessary to release an algorithm of incentives for creation of liquidity, which is fair for both exchanges and users who create liquidity.
-1. **Regulation** - We believe that governments will increase surveillance under the exchange of cryptocurrencies and tokens. For that reason, the decentralized exchange protocol should be able to provide **Anti Money Laundering** and **Know Your Customer** procedures.
-1. **Portfolio** - Most of the decentralized platforms do not provide an option for getting the detailed analysis of trades and making extracts to confirm the income. The **Excalibur _** protocol supports this opportunity – it would help users to interact with government agencies and declare their income.
+1. **Stimulation of market making** - Absence of a system that can stimulate decentralized trades leads to significant decrease of trader interest in decentralized platforms. Therefore, it is necessary to implement an algorithm of incentives for the creation of liquidity, which is fair for both exchanges and users who contribute.
+1. **Regulation** - We believe that governments will increase surveillance under the exchange of cryptocurrencies and tokens. For this reason, the decentralized exchange protocol should be able to provide Anti-Money Laundering and Know Your Customer procedures.
+1. **Portfolio** - Most decentralized platforms do not provide an option for receiving a detailed analysis of trades and making extracts to confirm income. The **Excalibur_ protocol** supports this opportunity – it would help users interact with government agencies and declare their income.
 
 ## Exchange Algorithm  
-At this stage, we give a review on the sequence of steps that are basic for the exchange of tokens of **ERC20** standard using the **Excalibur _** protocol:
+Here we  give a review of the sequence of basic steps for the exchange of tokens of **ERC20** standard using the **Excalibur_ protocol**:
 
 <p align="center">
   <img src="https://github.com/xclbrio/styleGuide/blob/master/exchangeAlgorithm.svg">
 </p>
 
-1. **Maker** makes a deposit on a decentralized exchange contract (**DEX**) for getting an opportunity of making transactions and obtaining information about the current balance of the token **A**.
-2. **Maker** creates an order for exchanging a token **A** on a token **B**, indicating preferred exchange rate, period of execution, and also signs the order with the private key.
-3. **Maker** can share the created order by any arbitrary communication (messengers, e-mail, etc.).
-4. **Taker** intercepts the order and decides whether to execute this order or not.
-5. **Taker** makes a deposit on the contract **DEX** for information on the balance of token **B** and operations with it.
+1. **Maker** makes a deposit on a decentralized exchange contract (DEX) for the opportunity of making transactions and obtaining information about the current balance of the **token A**.
+2. **Maker** creates an order for exchanging **token A** on for **token B**, indicating preferred exchange rate, period of execution, and also signs the order with the private key.
+3. **Maker** can share the created order by any arbitrary communication (messengers, e-mail, etc.)
+4. **Taker** intercepts the order and decides whether to execute or not.
+5. **Taker** makes a deposit on the contract **DEX** for information on the balance of **token B** and operations with it.
 6. **Taker** submits a signed **Maker** order to the contract **DEX**.
-7. Contract **DEX** verifies **Maker`s** signature, checks data whether the execution of the order has not expired, and the order has not being executed by someone else. In case all necessary conditions are followed, the contract exchanges tokens between the two parties according to specified rate.
+7. Contract **DEX** verifies **Maker`s** signature, checks data, verifies that the execution of the order has not expired, and finally, checks that the order has not been executed by someone else. In the event that all necessary conditions are met, the contract exchanges tokens between the two parties according to the specified rate.
 
 ### Order Organization
 Each order is a data array, which consists of order parameters, hash and **Maker’s** signature. All the parameters are combined and hashed by using the **sha3 ()** function, then **Maker** signs the created hash order by using its private key. 
