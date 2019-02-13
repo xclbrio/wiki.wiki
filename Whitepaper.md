@@ -33,8 +33,8 @@ Here we  give a review of the sequence of basic steps for the exchange of tokens
   <img src="https://github.com/xclbrio/styleGuide/blob/master/exchangeAlgorithm.svg">
 </p>
 
-1. **Maker** makes a deposit on a decentralized exchange contract (DEX) for the opportunity of making transactions and obtaining information about the current balance of the **token A**.
-2. **Maker** creates an order for exchanging **token A** on for **token B**, indicating preferred exchange rate, period of execution, and also signs the order with the private key.
+1. **Maker** makes a deposit on a decentralized exchange contract (**DEX**) for the opportunity of making transactions and obtaining information about the current balance of **token A**.
+2. **Maker** creates an order for exchanging **token A** for **token B**, indicating preferred exchange rate, period of execution, and also signs the order with the private key.
 3. **Maker** can share the created order by any arbitrary communication (messengers, e-mail, etc.)
 4. **Taker** intercepts the order and decides whether to execute or not.
 5. **Taker** makes a deposit on the contract **DEX** for information on the balance of **token B** and operations with it.
@@ -123,7 +123,7 @@ As the protocol **Excalibur_** contains a single standard of the order’s objec
 Proceeding from the aforementioned liquidity problem, usage of **DLL** implies charges as a percentage of the commission for each **DEX** in the pool. This measure is necessary to motivate the creation of total **liquidity**, which will be described in the following sections.
 
 ### DLL Algorithm
-**DLL** is a concept like the **Ethereum** and **Bitcoin** networks. In **DLL** there is also a stream of objects that need to be calculated for a reward. In this concept, each **DEX** is a subpool with **Takers** users who can execute orders entering the subpool, for which **DEX** receives an award in the form of commission and may, at its discretion, share this reward with its users.
+**DLL** is a concept like the **Ethereum** and **Bitcoin** networks. In **DLL** there is also a stream of objects that need to be calculated for a reward. In this concept, each **DEX** is a subpool with **Takers**, users who can execute orders entering the subpool, for which **DEX** receives an award in the form of commission and may, at its discretion, share this reward with its users.
 
 
 Each product that uses **Excalibur_ protocol** for exchange and wants to connect to **DLL** must add the address of the admin wallet to the smart protocol contract. This address will identify the product in the global pool. Further, each DEX that participates in the global pool will sign each order created on this **DEX** using the address that was previously registered in the contract. Thus, when executing an order, you can always track which **DEX** it was created from and limit the use of the global pool to **DEX** which are registered in it.
