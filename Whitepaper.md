@@ -1,3 +1,7 @@
+
+
+
+
 ## What is `Excalibur_`?
 The `Excalibur_` project consists of the following parts:
 
@@ -90,4 +94,7 @@ All network administration is managed by token holder votings. The Decentralized
 3. Assign the price for connection to the pool (in STN tokens) for each new product (project) that is willing to be connected to the global pool (**DLL**).
 4. Remove products (projects) out of the global pool (**DLL**).
 
- Reference: [xclbr.io](xclbr.io)
+## References: 
+1. https://www.reddit.com/r/EtherDelta/comments/6kdiyl/smart_contract_overview/
+2. https://media.consensys.net/state-of-decentralized-exchanges-2018-276dad340c79
+3. https://medium.com/totle/decentralized-exchanges-three-types-that-will-be-essential-for-the-crypto-economy-91461b330f50
