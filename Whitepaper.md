@@ -1,7 +1,3 @@
-
-
-
-
 ## What is `Excalibur_`?
 The `Excalibur_` project consists of the following parts:
 
