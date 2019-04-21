@@ -23,7 +23,7 @@ In the `Excalibur_` system the maker’s commission is always taken by the excha
 
 > The larger volume of executed orders by a given project, the less project pays in commissions to the pool. 
 
-The commission that the global pool charges with **DEX** is calculated by using the following formula where:
+The commission that the global pool charges with **DEX** is calculated by using the following formula:
 
 <br>
 <a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;\dpi{300}&space;\huge&space;\frac{\left&space;(poolMakerFee&space;\times&space;\frac{dexAMakerVolume}{poolMakerVolume}&space;\right&space;)&space;&plus;&space;\left&space;(poolTakerFee&space;\times&space;\frac{dexATakerVolume}{poolTakerVolume}&space;\right&space;)}{\frac{dexATotalVolume}{poolTotalVolume}}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;\dpi{300}&space;\huge&space;\frac{\left&space;(poolMakerFee&space;\times&space;\frac{dexAMakerVolume}{poolMakerVolume}&space;\right&space;)&space;&plus;&space;\left&space;(poolTakerFee&space;\times&space;\frac{dexATakerVolume}{poolTakerVolume}&space;\right&space;)}{\frac{dexATotalVolume}{poolTotalVolume}}" title="\huge \frac{\left (poolMakerFee \times \frac{dexAMakerVolume}{poolMakerVolume} \right ) + \left (poolTakerFee \times \frac{dexATakerVolume}{poolTakerVolume} \right )}{\frac{dexATotalVolume}{poolTotalVolume}}" /></a>
