@@ -21,10 +21,6 @@ by the decentralized community.
 
 In the `Excalibur_` system the maker’s commission is always taken by the exchange that has created the order, and the taker’s commission is only taken by the exchange that has executed this order. This makes it profitable for projects to share their orders.
 
-`Excalibur_` allows order makers to gain profit. Each exchange
-product that is connected to the global pool (**DLL**) is rewarded with the STN token, proportionally to the volume of the executed orders of the exchange for the current period of time*.
-(* the time between STN token emissions)
-
 > The larger volume of executed orders by a given project, the less project pays in commissions to the pool. 
 
 The commission that the global pool charges with **DEX** is calculated by using the following formula where:
@@ -79,6 +75,9 @@ According to submitted data, we see that the aggregate fee set by the pool in th
 <br>
 
 ## STN Token Model
+`Excalibur_` allows order makers to gain profit. Each exchange
+product that is connected to the global pool (**DLL**) is rewarded with the STN token, proportionally to the volume of the executed orders of the exchange for the current period of time (the time between STN token emissions).
+
 Each **STN** token is ensured by the commissions, which goes to the pool from each executed order in its network. This means that every owner 
 of the **STN** token may cash its tokens through the special smart-contract `Storage` that accumulates all commissions from the global pool (**DLL**). The moment the owner cashes his tokens, these tokens are burnt and are gone from circulation. In this case, other tokens are not dropping in price according to the price of the common `Storage` volume. 
 
