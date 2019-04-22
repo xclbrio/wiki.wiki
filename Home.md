@@ -5,4 +5,4 @@
 At the moment, you can read this sections:
 
 * [Whitepaper](https://github.com/xclbrio/wiki/wiki/Whitepaper)
-* [JavaScript Library](https://github.com/xclbrio/wiki/wiki/JavaScript-API)
+* [JavaScript Library](https://github.com/xclbrio/wiki/wiki/JavaScript-Library)
