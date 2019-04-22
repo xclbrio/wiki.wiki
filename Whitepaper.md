@@ -70,7 +70,7 @@ Fee estimation approach based on pool commission formula:
 According to submitted data, we see that the aggregate fee set by the pool in the amount of 0.1% of the exchange volume for the period is going to be distributed between its individual **DEX** according to their contribution and role into the formation and use of total pool liquidity in the following sequence:
 
 <br>
-<img src="https://latex.codecogs.com/gif.latex?\inline&space;\dpi{200}&space;\sum_{I=1}^{n}&space;dexIpoolFee&space;\times&space;dexITotalVolume" title="\sum_{I=1}^{n} dexIpoolFee \times dexITotalVolume" />
+<a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;\dpi{300}&space;\huge&space;\sum_{I=1}^{n}dexIpoolFee\times&dexITotalVolume" target="_blank"><img src="https://latex.codecogs.com/svg.latex?\inline&space;\dpi{300}&space;\huge&space;\sum_{I=1}^{n}dexIpoolFee\times&dexITotalVolume" title="\huge \sum_{I=1}^{n}dexIpoolFee\times&dexITotalVolume" /></a>
 <br>
 <br>
 
