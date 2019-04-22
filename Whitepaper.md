@@ -17,7 +17,7 @@ You need `Excalibur_` to build your own decentralized exchange and to provide it
 The above-mentioned functionality of the protocol is possible due to the global liquidity pool  (**Decentralized Liquidity Layer**), that is controlled by a special smart-contract.  This smart contract is to keep track of all products that are connected with the pool and saves the statistics of executed orders.
 
 The global pool (**DLL**) has its own commission that is appointed 
-by the decentralized community.
+by the decentralized community. All of the global pool's commission is collected in the special smart-contract - `Storage_`.
 
 In the `Excalibur_` system the maker’s commission is always taken by the exchange that has created the order, and the taker’s commission is only taken by the exchange that has executed this order. This makes it profitable for projects to share their orders.
 
