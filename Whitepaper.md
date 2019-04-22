@@ -83,12 +83,13 @@ of the **STN** token may cash its tokens through the special smart-contract `Sto
 ## The Decentralized community (DAO)
 All network administration is managed by token holder votings. The Decentralized Community (**DAO**) of the **STN** tokens are able to:
 
-1. Determine the volume and the time for the emission of **STN** tokens.
-2. Set the commission amount of the global pool.
-3. Assign the price for connection to the pool (in STN tokens) for each new product (project) that is willing to be connected to the global pool (**DLL**).
-4. Remove products (projects) out of the global pool (**DLL**).
+* Determine the volume and the time for the emission of **STN** tokens.
+* Set the commission amount of the global pool.
+* Assign the price for connection to the pool (in STN tokens) for each new product (project) that is willing to be connected to the global pool (**DLL**).
+* Remove products (projects) out of the global pool (**DLL**).
+* Accept/Decline smart contracts code updates.
 
 ## References: 
-1. https://www.reddit.com/r/EtherDelta/comments/6kdiyl/smart_contract_overview/
-2. https://media.consensys.net/state-of-decentralized-exchanges-2018-276dad340c79
-3. https://medium.com/totle/decentralized-exchanges-three-types-that-will-be-essential-for-the-crypto-economy-91461b330f50
+* https://www.reddit.com/r/EtherDelta/comments/6kdiyl/smart_contract_overview/
+* https://media.consensys.net/state-of-decentralized-exchanges-2018-276dad340c79
+* https://medium.com/totle/decentralized-exchanges-three-types-that-will-be-essential-for-the-crypto-economy-91461b330f50
