@@ -72,7 +72,6 @@ According to submitted data, we see that the aggregate fee set by the pool in th
 <br>
 <a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;\dpi{300}&space;\huge&space;\sum_{I=1}^{n}dexIpoolFee\times&dexITotalVolume" target="_blank"><img src="https://latex.codecogs.com/svg.latex?\inline&space;\dpi{300}&space;\huge&space;\sum_{I=1}^{n}dexIpoolFee\times&dexITotalVolume" title="\huge \sum_{I=1}^{n}dexIpoolFee\times&dexITotalVolume" /></a>
 <br>
-<br>
 
 ## STN Token Model
 `Excalibur_` allows order makers to gain profit. Each exchange
