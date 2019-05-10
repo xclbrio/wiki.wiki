@@ -26,7 +26,7 @@ In the `Excalibur_` system the maker’s commission is always taken by the excha
 The commission that the global pool charges with **DEX** is calculated by using the following formula:
 
 <br>
-<a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;\dpi{300}&space;\huge&space;\frac{\left&space;(poolMakerFee&space;\times&space;\frac{dexAMakerVolume}{poolMakerVolume}&space;\right&space;)&space;&plus;&space;\left&space;(poolTakerFee&space;\times&space;\frac{dexATakerVolume}{poolTakerVolume}&space;\right&space;)}{\frac{dexATotalVolume}{poolTotalVolume}}" target="_blank"><img src="https://latex.codecogs.com/svg.latex?\inline&space;\dpi{300}&space;\huge&space;\frac{\left&space;(poolMakerFee&space;\times&space;\frac{dexAMakerVolume}{poolMakerVolume}&space;\right&space;)&space;&plus;&space;\left&space;(poolTakerFee&space;\times&space;\frac{dexATakerVolume}{poolTakerVolume}&space;\right&space;)}{\frac{dexATotalVolume}{poolTotalVolume}}" title="\huge \frac{\left (poolMakerFee \times \frac{dexAMakerVolume}{poolMakerVolume} \right ) + \left (poolTakerFee \times \frac{dexATakerVolume}{poolTakerVolume} \right )}{\frac{dexATotalVolume}{poolTotalVolume}}" /></a>
+<img src="https://github.com/xclbrio/wiki/raw/master/img/dexComission.svg">
 <br>
 
 , where:
@@ -70,7 +70,7 @@ Fee estimation approach based on pool commission formula:
 According to submitted data, we see that the aggregate fee set by the pool in the amount of 0.1% of the exchange volume for the period is going to be distributed between its individual **DEX** according to their contribution and role into the formation and use of total pool liquidity in the following sequence:
 
 <br>
-<a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;\dpi{300}&space;\huge&space;\sum_{I=1}^{n}dexIpoolFee\times&dexITotalVolume" target="_blank"><img src="https://latex.codecogs.com/svg.latex?\inline&space;\dpi{300}&space;\huge&space;\sum_{I=1}^{n}dexIpoolFee\times&dexITotalVolume" title="\huge \sum_{I=1}^{n}dexIpoolFee\times&dexITotalVolume" /></a>
+<img src="https://github.com/xclbrio/wiki/raw/master/img/totalComission.svg">
 <br>
 
 ## STN Token Model
