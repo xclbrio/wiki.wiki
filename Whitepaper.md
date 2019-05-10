@@ -77,7 +77,7 @@ According to submitted data, we see that the aggregate fee set by the pool in th
 
 Users are required to have **STN** tokens to take full advantage of `Excalibur_`. With those tokens, developers can pay for connection to the global liquidity pool.
 
-Each exchange product that is connected to the global pool (**DLL**) is rewarded with the STN token, proportionally to the volume of the executed orders of the exchange for the current period of time (the time between **STN** token emissions). Only products that are connected to the pool are eligible to receive **STN** tokens.
+Each exchange product that is connected to the global pool (**DLL**) is rewarded with the **STN** token, proportionally to the volume of the executed orders of the exchange for the current period of time (the time between **STN** token emissions). Only products that are connected to the pool are eligible to receive **STN** tokens.
 
 Every **STN** token holder has access to assets collected via fees of the global pool. This means that every owner of the **STN** token may exchange its tokens through the special smart-contract `Storage_` that accumulates all commissions from the global pool (**DLL**). The moment the owner cashes his tokens, these tokens are burnt and are gone from circulation. In this case, other tokens are not dropping in price according to the price of the common `Storage_` volume. Tokens can be exchanged only if the decentralized community of **STN** holders give approval.
 
