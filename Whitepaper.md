@@ -74,8 +74,7 @@ According to submitted data, we see that the aggregate fee set by the pool in th
 <br>
 
 ## STN Token Model
-`Excalibur_` allows order makers to gain profit. Each exchange
-product that is connected to the global pool (**DLL**) is rewarded with the STN token, proportionally to the volume of the executed orders of the exchange for the current period of time (the time between STN token emissions).
+Each exchange product that is connected to the global pool (**DLL**) is rewarded with the STN token, proportionally to the volume of the executed orders of the exchange for the current period of time (the time between STN token emissions).
 
 Each **STN** token is ensured by the commissions, which goes to the pool from each executed order in its network. This means that every owner 
 of the **STN** token may cash its tokens through the special smart-contract `Storage` that accumulates all commissions from the global pool (**DLL**). The moment the owner cashes his tokens, these tokens are burnt and are gone from circulation. In this case, other tokens are not dropping in price according to the price of the common `Storage` volume. 
